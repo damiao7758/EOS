@@ -1,0 +1,50 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ---- Rust ----
+target/
+Cargo.lock.bak
+
+# ---- 构建中间产物 ----
+*.pdb
+*.lib
+dist/
+dist_hd/
+dist_obf/
+build/
+*.build/
+*.dist/
+*.onefile-build/
+nuitka-crash-report.xml
+
+# ---- 通用二进制（默认不收录，仅 release/ 下的预编译产物例外） ----
+*.exe
+*.dll
+
+# ---- 发布版二进制（刻意收录，便于直接使用） ----
+!decrypt-tool/release/*.exe
+!decrypt-tool/release/*.dll
+!gm-tool/release/*.exe
+!gm-tool/release/*.dll
+!repair-tool/release/*.exe
+!repair-tool/release/*.dll
+
+# ---- 本地资源 / 夹具（体积大且含游戏数据） ----
+**/fixtures/*/
+**/fixtures/manifest.json
+samples/
+*.u
+*.u.out
+
+# ---- IDE / 系统 ----
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

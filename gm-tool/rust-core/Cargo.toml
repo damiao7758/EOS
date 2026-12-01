@@ -1,0 +1,21 @@
+[package]
+name = "msvcp140r"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[features]
+default = ["anti-debug"]
+anti-debug = []
+anti-timing = ["anti-debug"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+overflow-checks = false

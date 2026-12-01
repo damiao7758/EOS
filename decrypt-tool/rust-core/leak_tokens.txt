@@ -1,0 +1,25 @@
+# 强制敏感项（命中即 FAIL）
+CCA0B7D0
+ff415473849ac8a6
+88ffa7a4237844a0
+9e2a83c1
+SBENCRYPTIONKEYCONTAINER10
+Microsoft Strong Cryptographic Provider
+CryptAcquireContextW
+CryptReleaseContext
+CryptCreateHash
+CryptDestroyHash
+CryptHashData
+CryptDeriveKey
+CryptDestroyKey
+CryptEncrypt
+CryptDecrypt
+NtQueryInformationProcess
+CheckRemoteDebuggerPresent
+IsDebuggerPresent
+damiao
+advapi32
+eoscore
+EOS_SERVER
+EOS_DECRYPT
+EOSDecryptor

@@ -1,0 +1,32 @@
+[package]
+name = "eos_core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+# cdylib: 给 Python/其他语言 FFI 加载；staticlib: 可链入 C/C++；rlib: Rust 内部使用
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[[bin]]
+name = "eos_core_cli"
+path = "src/main.rs"
+required-features = ["cli"]
+
+[features]
+default = ["anti-debug"]
+# 仅本地调试用的命令行冒烟入口，发布 cdylib 时不编译
+cli = []
+# 温和用户态反调试：PEB / NtQueryInformationProcess / CheckRemoteDebuggerPresent（默认开）
+anti-debug = []
+# 激进项：rdtsc 单步时序检测（默认关，需要时 --features anti-timing；可能轻微误伤慢机器）
+anti-timing = ["anti-debug"]
+
+[profile.release]
+# 体积与逆向成本：LTO + 单代码生成单元 + 优化体积 + strip
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+overflow-checks = false
