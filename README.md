@@ -86,6 +86,20 @@ EOS_MD/
 
 各工具的依赖与构建命令见子目录 README。
 
+## 下载
+
+不想碰源码的话，直接去 [**Releases**](https://github.com/damiao7758/EOS/releases/latest) 下载（均为单文件，双击即用，无需 Python 环境）：
+
+| 下载 | 大小 | 对应源码 |
+|---|---|---|
+| [EOS_GM_Tool_70.exe](https://github.com/damiao7758/EOS/releases/latest/download/EOS_GM_Tool_70.exe) | 48.8 MB | `gm-tool/release/EOS_GM_Tool_70.exe` |
+| [ITEM.txt](https://github.com/damiao7758/EOS/releases/latest/download/ITEM.txt) | 1.4 MB | `gm-tool/release/ITEM.txt`（**必须与 GM exe 同目录**） |
+| [EOS_Decrypt_Tool.exe](https://github.com/damiao7758/EOS/releases/latest/download/EOS_Decrypt_Tool.exe) | 7.2 MB | `decrypt-tool/release/EOS加解密工具.exe` |
+| [EOS_Repair_Tool.exe](https://github.com/damiao7758/EOS/releases/latest/download/EOS_Repair_Tool.exe) | 6.8 MB | `repair-tool/release/EOS修复开放外网工具.exe` |
+
+> Release 附件用了纯 ASCII 文件名（`EOS_Decrypt_Tool.exe` / `EOS_Repair_Tool.exe`），
+> 因为 GitHub 上传接口对中文附件名的处理不稳定；文件内容与 `release/` 下的中文名产物完全一致。
+
 ## 预编译产物
 
 三个工具均已编译好，放在各自目录的 `release/` 下，解压即可直接运行，无需 Python 环境：
